@@ -1,6 +1,10 @@
 data.json
 .env
 .env.*
+*.key
+*.pem
+*.log
+*.tsbuildinfo
 AGENTS.md
 README-zh.md
 RELEASE_NOTES.md
@@ -9,14 +13,15 @@ ReleaseNotes.md
 ReleaseNotes-zh.md
 release-notes/
 node_modules/
-src/
-scripts/
-tests/
-docs/
-核心文档/
-开发日志/
-专题文档/
-临时文档/
-文档归档/
-.tmp/
-*.log
+
+# Private source repository content must never be staged here.
+/src/
+/scripts/
+/tests/
+/docs/
+/核心文档/
+/开发日志/
+/专题文档/
+/临时文档/
+/文档归档/
+/.tmp/
