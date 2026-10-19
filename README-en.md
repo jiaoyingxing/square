@@ -18,13 +18,9 @@
   </a>
 </p>
 
-> Turn daily actions in Obsidian into small blocks you can see and tap.
+Do your daily check-ins inside Obsidian.
 
-Many people keep goals, reviews, journals, and project notes in Obsidian, but still use another app when it is time to check in.
-
-Square is built for that gap. The things you want to continue appear as small blocks on a lightweight board, and every block stands for one Markdown project note. Open one, record what happened, and the result still goes back to ordinary Markdown notes.
-
-Square is not mainly about reminders, streaks, leaderboards, or a habit community. It is a light, visual entry point on top of your notes: easier to see, easier to record, easier to review.
+Each small block stands for one thing you keep doing—reading, exercise, writing, drinking water, or any project. Tap it, fill in the record, and the data goes straight back to the matching Markdown note.
 
 ## 1. How It Works
 
