@@ -1,9 +1,9 @@
 {
   "id": "square",
   "name": "Square",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minAppVersion": "1.11.4",
-  "description": "Track habits and projects with a visual daily check-in grid and weekly and monthly progress views.",
+  "description": "用小方块追踪习惯与项目，周月视图纵览进度。Track habits and projects with a grid of small squares, plus weekly and monthly progress views.",
   "author": "Jiao Yingxing",
   "isDesktopOnly": false
 }
