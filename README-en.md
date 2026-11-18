@@ -20,13 +20,13 @@
 
 Do your daily check-ins inside Obsidian.
 
-Each small block stands for one thing you keep doing—reading, exercise, writing, drinking water, or any project. Tap it, fill in the record, and the data goes straight back to the matching Markdown note.
+Each small block stands for one thing you keep doing—reading, exercise, writing, drinking water, or any project. Tap it to check in directly; when you want more detail, right-click on desktop or long-press on mobile to open the record modal, and the data goes straight back to the matching Markdown note.
 
 ## 1. How It Works
 
 One project equals one Markdown note. The small block is that note's daily entry point on the board.
 
-Tapping a block opens the quick record modal; for a simple project it is close to a single confirmation. When you need more detail, you can add text, adjust the date, change the count, fill fixed fields, or attach something. After saving, the record is written back to the matching note.
+Tap a block to record directly (count projects add one to the count). Right-click on desktop or long-press on mobile to open the record modal, where you can add text, adjust the date, change the count, fill fixed fields, or attach something. After saving, the record is written back to the matching note.
 
 When you want to look back, open the week or month view. Charts are not the main workload; they are a second layer for review.
 
@@ -38,7 +38,8 @@ Features marked 🔒 require a license key; everything else is available right a
 |:---|:---|
 | 🟦 Project board | The main view shows one small block per project, so today's items are visible at a glance; blocks can be reordered by drag and can be dropped into the archive area |
 | 📝 Quick record | Confirmations, counts, text, date adjustment, and attachments; each project can also define its own fixed fields in the note |
-| 📊 Data views | Week and month views; the main area and the sidebar stats page share the same overview |
+| 📊 Data views | Week and month views; the sidebar stats page and the main board share the same summary model |
+| 📈 Header chart | Each project note shows a record chart at the top; a corner button returns to the board |
 | 📅 Future planning 🔒 | Edit schedules for future dates in the month view; requires a license |
 | 📄 Markdown write-back | Every record is saved as ordinary Markdown that coexists with your journals and reviews |
 | 🏷️ Project templates | Choose the recording shape when a project is created, so daily use stays light |
