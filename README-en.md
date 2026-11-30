@@ -74,7 +74,7 @@ Features marked 🔒 require a license key; everything else is available right a
 > [!CAUTION]
 > Do not publish `.obsidian/plugins/square/data.json`. It may contain local settings, license state, and legacy configuration data.
 
-To get a license key, search for **焦应行** on Xiaohongshu.
+To get a license key, search for **焦应行** on RedNote.
 
 ## 6. Installation
 
@@ -113,4 +113,4 @@ Square requires Obsidian `1.11.4` or later.
 ## 8. Contact
 
 - Bugs, reproducible issues, and feature requests: [GitHub Issues](https://github.com/jiaoyingxing/square/issues)
-- License keys and community: search **焦应行** on Xiaohongshu 🔍
+- License keys and community: search **焦应行** on RedNote 🔍
