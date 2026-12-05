@@ -1,21 +1,12 @@
 # Square 小方块
 
-<p align="center">
-  <a href="https://github.com/jiaoyingxing/square/releases">
-    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/square/total.svg?style=flat-square&label=Release%20downloads" />
-  </a>
-  <a href="https://github.com/jiaoyingxing/square/releases">
-    <img alt="Latest release" src="https://img.shields.io/github/v/release/jiaoyingxing/square?style=flat-square&label=Latest%20release" />
-  </a>
-  <a href="https://community.obsidian.md/plugins/square">
-    <img alt="Obsidian Plugin" src="https://img.shields.io/badge/Obsidian-Plugin-7c3aed?style=flat-square" />
-  </a>
-  <a href="./README.md">
-    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" />
-  </a>
-  <a href="./README-en.md">
-    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" />
-  </a>
+<p>
+  <a href="https://github.com/jiaoyingxing/square/releases"><img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/square/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" /></a>
+  <a href="https://github.com/jiaoyingxing/square/releases"><img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/square?style=flat-square&label=Last%20release&logo=github" height="24" /></a>
+  <a href="https://community.obsidian.md/plugins/square"><img alt="Obsidian 社区插件" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" /></a>
+  <img alt="Obsidian 版本要求" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiaoyingxing%2Fsquare%2Fmain%2Fmanifest.json&query=%24.minAppVersion&label=Obsidian&suffix=%2B&color=7C3AED&logo=obsidian&logoColor=white&style=flat-square" height="24" />
+  <a href="./README.md"><img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" /></a>
+  <a href="./README-en.md"><img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" /></a>
 </p>
 
 在 Obsidian 里完成日常打卡。
