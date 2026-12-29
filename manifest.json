@@ -1,7 +1,7 @@
 {
   "id": "square",
   "name": "Square",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "minAppVersion": "1.11.4",
   "description": "用小方块追踪习惯与项目，周月视图纵览进度。Track habits and projects with a grid of small squares, plus weekly and monthly progress views.",
   "author": "Jiao Yingxing",
